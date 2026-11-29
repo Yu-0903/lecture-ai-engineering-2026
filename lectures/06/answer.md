@@ -38,8 +38,6 @@
 [tool call]   glossary_get_lecture_summary({'lecture': 2})
 [tool return] glossary_get_lecture_summary -> # 第2回 ファインチューニングとLoRA
 
-この回のねらい
-
 - 事前学習とファインチューニングの違い、ファインチューニングが向く場面と向かない場面を理解する
 - LoRAの考え方を理解し、Google Colab上で小さなモデルを…
 [usage] 入力 5,942 tokens / 出力 254 tokens / モデル応答 2 回
